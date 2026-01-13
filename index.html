@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reverb</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="reverb">
+      <h1>Convolution Reverb</h1>
+
+      <audio id="player" controls src="song.mp3"></audio>
+
+      <div class="controls">
+        <div class="control">
+          <label>Impulse</label>
+          <select id="irSelect">
+            <option value="room">Room</option>
+            <option value="hall">Hall</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label>Dry</label>
+          <input
+            type="range"
+            id="dry"
+            min="0"
+            max="1"
+            step="0.01"
+            value="0.8"
+          />
+        </div>
+
+        <div class="control">
+          <label>Wet</label>
+          <input
+            type="range"
+            id="wet"
+            min="0"
+            max="1"
+            step="0.01"
+            value="0.5"
+          />
+        </div>
+
+        <div class="control">
+          <label>Size</label>
+          <input
+            type="range"
+            id="size"
+            min="0.5"
+            max="2"
+            step="0.01"
+            value="1"
+          />
+        </div>
+
+        <div class="control">
+          <label>Decay</label>
+          <input
+            type="range"
+            id="decay"
+            min="0.5"
+            max="3"
+            step="0.01"
+            value="1"
+          />
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
